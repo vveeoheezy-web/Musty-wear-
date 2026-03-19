@@ -1,0 +1,5 @@
+{
+  "name": "Musty Wear",
+  "description": "An online clothing store where users can browse, select sizes and colors, and purchase clothes directly. Includes an admin panel for inventory management.",
+  "requestFramePermissions": []
+}
